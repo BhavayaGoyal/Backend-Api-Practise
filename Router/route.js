@@ -12,7 +12,7 @@ router.delete("/deleteData/:id", deleteUser);
 
 router.get("/getStudent", getStudent);
 router.post("/insertStudent", insertStudent);
-router.delete("/removeStudent", removeStudent);
+router.delete("/insertStudent", removeStudent);
 router.put("/updateStudent",updateStudent)
 
 
